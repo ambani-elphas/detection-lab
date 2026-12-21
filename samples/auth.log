@@ -1,0 +1,49 @@
+Dec 20 08:58:02 web-01 sshd[611]: Server listening on 0.0.0.0 port 22.
+Dec 20 09:01:02 web-01 sshd[1201]: Accepted publickey for alice from 198.51.100.20 port 50122 ssh2: ED25519 SHA256:Zx3kq9VbYpU1d0Ew8n4FhJt2sLmA7cRgOiTyPq5WvXs
+Dec 20 09:01:02 web-01 sshd[1201]: pam_unix(sshd:session): session opened for user alice(uid=1000) by alice(uid=0)
+Dec 20 09:03:02 web-01 sudo[1240]:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 20 09:03:02 web-01 sudo[1240]: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+Dec 20 09:03:02 web-01 sudo[1240]: pam_unix(sudo:session): session closed for user root
+Dec 20 09:14:07 web-01 sshd[2301]: Failed password for root from 203.0.113.45 port 40000 ssh2
+Dec 20 09:14:07 web-01 sshd[2301]: Connection closed by authenticating user root 203.0.113.45 port 40000 [preauth]
+Dec 20 09:14:11 web-01 sshd[2302]: Invalid user admin from 203.0.113.45 port 40007
+Dec 20 09:14:11 web-01 sshd[2302]: Failed password for invalid user admin from 203.0.113.45 port 40007 ssh2
+Dec 20 09:14:11 web-01 sshd[2302]: Connection closed by invalid user admin 203.0.113.45 port 40007 [preauth]
+Dec 20 09:14:15 web-01 sshd[2303]: Failed password for root from 203.0.113.45 port 40014 ssh2
+Dec 20 09:14:15 web-01 sshd[2303]: Connection closed by authenticating user root 203.0.113.45 port 40014 [preauth]
+Dec 20 09:14:19 web-01 sshd[2304]: Invalid user ubuntu from 203.0.113.45 port 40021
+Dec 20 09:14:19 web-01 sshd[2304]: Failed password for invalid user ubuntu from 203.0.113.45 port 40021 ssh2
+Dec 20 09:14:19 web-01 sshd[2304]: Connection closed by invalid user ubuntu 203.0.113.45 port 40021 [preauth]
+Dec 20 09:14:23 web-01 sshd[2305]: Invalid user test from 203.0.113.45 port 40028
+Dec 20 09:14:23 web-01 sshd[2305]: Failed password for invalid user test from 203.0.113.45 port 40028 ssh2
+Dec 20 09:14:23 web-01 sshd[2305]: Connection closed by invalid user test 203.0.113.45 port 40028 [preauth]
+Dec 20 09:14:27 web-01 sshd[2306]: Invalid user oracle from 203.0.113.45 port 40035
+Dec 20 09:14:27 web-01 sshd[2306]: Failed password for invalid user oracle from 203.0.113.45 port 40035 ssh2
+Dec 20 09:14:27 web-01 sshd[2306]: Connection closed by invalid user oracle 203.0.113.45 port 40035 [preauth]
+Dec 20 09:14:31 web-01 sshd[2307]: Failed password for root from 203.0.113.45 port 40042 ssh2
+Dec 20 09:14:31 web-01 sshd[2307]: Connection closed by authenticating user root 203.0.113.45 port 40042 [preauth]
+Dec 20 09:14:35 web-01 sshd[2308]: Invalid user postgres from 203.0.113.45 port 40049
+Dec 20 09:14:35 web-01 sshd[2308]: Failed password for invalid user postgres from 203.0.113.45 port 40049 ssh2
+Dec 20 09:14:35 web-01 sshd[2308]: Connection closed by invalid user postgres 203.0.113.45 port 40049 [preauth]
+Dec 20 09:14:39 web-01 sshd[2309]: Failed password for deploy from 203.0.113.45 port 40056 ssh2
+Dec 20 09:14:39 web-01 sshd[2309]: Connection closed by authenticating user deploy 203.0.113.45 port 40056 [preauth]
+Dec 20 09:14:43 web-01 sshd[2310]: Failed password for root from 203.0.113.45 port 40063 ssh2
+Dec 20 09:14:43 web-01 sshd[2310]: Connection closed by authenticating user root 203.0.113.45 port 40063 [preauth]
+Dec 20 09:14:47 web-01 sshd[2311]: Invalid user git from 203.0.113.45 port 40070
+Dec 20 09:14:47 web-01 sshd[2311]: Failed password for invalid user git from 203.0.113.45 port 40070 ssh2
+Dec 20 09:14:47 web-01 sshd[2311]: Connection closed by invalid user git 203.0.113.45 port 40070 [preauth]
+Dec 20 09:14:51 web-01 sshd[2312]: Invalid user admin from 203.0.113.45 port 40077
+Dec 20 09:14:51 web-01 sshd[2312]: Failed password for invalid user admin from 203.0.113.45 port 40077 ssh2
+Dec 20 09:14:51 web-01 sshd[2312]: Connection closed by invalid user admin 203.0.113.45 port 40077 [preauth]
+Dec 20 09:14:55 web-01 sshd[2312]: error: maximum authentication attempts exceeded for root from 203.0.113.45 port 40091 ssh2 [preauth]
+Dec 20 09:15:04 web-01 sshd[2313]: Accepted password for deploy from 203.0.113.45 port 40107 ssh2
+Dec 20 09:15:04 web-01 sshd[2313]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by deploy(uid=0)
+Dec 20 09:15:44 web-01 sudo[2318]:   deploy : 3 incorrect password attempts ; TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec 20 09:31:55 web-01 sshd[2410]: Failed password for invalid user x from 192.0.2.250 port 4444 from 198.51.100.77 port 51122 ssh2
+Dec 20 09:31:55 web-01 sshd[2411]: banner exchange: Connection from 198.51.100.90 port 60212: invalid format
+Dec 20 09:36:55 web-01 sshd[2420]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.77  user=root
+Dec 20 09:36:55 web-01 sshd[2420]: Received disconnect from 198.51.100.77 port 51130:11: Bye Bye [preauth]
+Dec 20 09:56:55 web-01 sshd[1201]: pam_unix(sshd:session): session closed for user alice
+Dec 20 09:56:55 web-01 sshd[1201]: Disconnected from user alice 198.51.100.20 port 50122
+Dec 20 09:56:55 web-01 systemd-logind[540]: Session 7 logged out. Waiting for processes to exit.
+2026-12-20T10:02:41.512834+00:00 db-01 sshd-session[3301]: Accepted publickey for bob from 2001:db8::17 port 61002 ssh2: RSA SHA256:q2Lx0Hn7Pz3VbE1kWm9YtR4uJc6sAd8FgOiTyPq5WvX
